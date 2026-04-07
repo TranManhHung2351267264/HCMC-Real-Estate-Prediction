@@ -1,0 +1,14 @@
+# Bỏ qua dữ liệu nặng
+data/raw.csv
+data/processed.csv
+
+# Bỏ qua các file mô hình nặng (trên 100MB thường bị GitHub chặn)
+model/*.joblib
+model/*.txt
+model/*.json
+
+# Bỏ qua các file rác của Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
